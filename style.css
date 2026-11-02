@@ -212,3 +212,7 @@ body {
   /* Tint the actual image to match #02849C without a CSS mask. */
   filter: brightness(0) saturate(100%) invert(35.06720%) sepia(99.94461%) saturate(497.02145%) hue-rotate(143.77359deg) brightness(95.79328%) contrast(98.43750%);
 }
+
+.menu-photo[src="assets/habh-blue.png"] {
+  object-fit: contain;
+}
