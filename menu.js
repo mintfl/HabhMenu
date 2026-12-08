@@ -26,6 +26,8 @@ const HABH_MENU = {
         { ar: "مُعزز مانجو", en: "Infused Mango", price: 18, image: "assets/menu/coldercoffee.jpg" },
         { ar: "مُعزز فراولة", en: "Infused Strawberry", price: 18, image: "assets/menu/coldercoffee.jpg" },
         { ar: "مُعزز بطيخ", en: "Infused Watermelon", price: 18, image: "assets/menu/coldercoffee.jpg" },
+        { ar: "مُعزز كيندر", en: "Infused Kinder", price: 19, image: "assets/menu/coldercoffee.jpg" },
+        { ar: "مُعزز عنب", en: "Infused Grapes", price: 18, image: "assets/menu/coldercoffee.jpg" },
         { ar: "مُعزز خوخ", en: "Infused Peach", price: 18, image: "assets/menu/coldercoffee.jpg" },
         { ar: "مُعزز زهور", en: "Infused Flowers", price: 18, image: "assets/menu/coldercoffee.jpg" },
       ]
