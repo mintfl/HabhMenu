@@ -37,7 +37,7 @@ const HABH_MENU = {
       // Prices include 15% VAT, rounded to two decimals.
       items: [
         { ar: "قهوة اليوم", en: "Coffee of the Day", price: 8, image: "assets/menu/cup.jpg" },
-        { ar: "إسبريسو فريدو", en: "Espresso Fredo", price: 10, image: "assets/menu/coldercoffee.jpg" },
+        { ar: "إسبريسو فريدو", en: "Espresso Fredo", price: 10, image: "assets/cup.JPG" },
         { ar: "سبانش لاتيه بارد", en: "Iced Spanish Latte", price: 16, image: "assets/menu/icedcoffee.jpg" },
         { ar: "لاتيه بارد", en: "Iced Latte", price: 14, image: "assets/menu/icedcoffee.jpg" },
         { ar: "كولد برو", en: "Cold Brew", price: 15, image: "assets/menu/coldercoffee.jpg" },
